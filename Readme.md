@@ -4,7 +4,7 @@ In this project I deployed a FastAPI backend on AWS using ECS Fargate, an Applic
 
 ## Architecture
 
-![Architecture diagram](https://github.com/Dpk808/FastAPI-backend-aws/blob/main/Screenshots/fastapi-aws-architecture.png)
+![Architecture diagram](https://github.com/Dpk808/FastAPI-backend-AWS/blob/main/Screenshots/1%20fastapi-aws-architecture.png)
 
 ## Final values
 
