@@ -2,6 +2,8 @@
 
 In this project I deployed a FastAPI backend on AWS using ECS Fargate, an Application Load Balancer and CloudFront for HTTPS. I also set up autoscaling and continuous deployment, so pushing a new image to ECR automatically rolls out a new version. First I did everything by hand in the console (Part 1), then I rewrote the whole setup in Terraform (Part 2).
 
+Terraform Portion of this project: [Terraform-Fastapi-backend-AWS](https://github.com/Dpk808/Terraform-Fastapi-backend-AWS)
+
 ## Architecture
 
 ![Architecture diagram](https://github.com/Dpk808/FastAPI-backend-AWS/blob/main/Screenshots/1%20fastapi-aws-architecture.png)
